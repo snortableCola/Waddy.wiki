@@ -1,0 +1,1 @@
+todo: explain blockout process add images and video of blockout (w/ narration)
