@@ -1,5 +1,6 @@
-todo: talk about textures
+todo: talk about textures and lighting
 
-Sources: Qaddicted.com/wads
+# Sources: 
+[qaddicted.com](https://www.quaddicted.com/files/wads/)
 alice_tex.wad
 xatrix.wad
